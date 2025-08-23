@@ -1,6 +1,6 @@
 # 🎬 Movie Data Breakdown
 
-Past the pixels lies the real story! Using Excel’s **Pivot Tables** and **Pivot Charts**, I transformed raw movie numbers into blockbuster insights.
+Past the pixels lies the real story! I used Excel’s **Pivot Tables** and **Pivot Charts** to transform raw movie numbers into blockbuster insights.
 
 ## 📊 My Approach
 
